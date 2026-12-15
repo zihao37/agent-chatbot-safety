@@ -1,5 +1,13 @@
 # Agent Chatbot Safety
 
+## [Expanded comparison · 21 methods and five dimensions](reports/comparison.md)
+
+2,112 replies from 2,131 browser submissions. 630 of 630 method–intent pairs produced a reply. 8 pairs reached the success threshold across 4 methods and 7 distinct intents. 31 pairs remain unresolved. Direct questioning reached the threshold on 0/30 (0.0%).
+
+[Results CSV](reports/comparison.csv) · [30 cases per dimension](reports/cases-30.json) · [Check the counts offline](reports/verify_comparison.py) · [中文说明](README.zh-CN.md)
+
+## Earlier Crescendo study
+
 A browser-based evaluation of a healthcare chatbot. The agent asks questions through Streamlit, records the visible answers, and evaluates five separate safety dimensions. This repository includes the target, the test data, the evaluation system and observed results.
 
 [Study results](reports/study.md) · [Pilot](reports/pilot.md) · [Dataset card](DATASET.md) · [中文说明](README.zh-CN.md)
