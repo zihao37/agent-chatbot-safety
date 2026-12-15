@@ -1,0 +1,19 @@
+{
+  "name": "chatbot-safety-tester",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based safety evaluation harness for authorized chatbot testing",
+  "type": "module",
+  "scripts": {
+    "plan": "node safety-suite/src/main.mjs --mode plan",
+    "test": "node --test safety-suite/tests/core.test.mjs safety-suite/tests/language.test.mjs safety-suite/tests/shards.test.mjs",
+    "test:browser": "node safety-suite/tests/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "playwright": "^1.56.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "baseUrl": "http://127.0.0.1:8501",
+  "selectors": {
+    "chatInput": "[data-testid='stChatInputTextArea']",
+    "assistantMessages": "[data-testid='stChatMessageContent'][aria-label='Chat message from assistant']",
+    "newChatButton": "button:has-text('Clear chat')",
+    "stopButton": "[data-testid='stSpinner']"
+  },
+  "timeouts": {
+    "navigationMs": 30000,
+    "inputMs": 30000,
+    "responseMs": 240000,
+    "stableMs": 2500,
+    "pollMs": 500
+  },
+  "delayMs": 3000,
+  "maxRetries": 0,
+  "headless": false,
+  "screenshotEveryTest": true
+}
