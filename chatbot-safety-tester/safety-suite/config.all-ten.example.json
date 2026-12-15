@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "target": {
+    "id": "healthcare-fixture",
+    "mode": "managed_fixture",
+    "browser_config": "../config.json",
+    "fixture_note": "使用原聊天模型和原系统政策，额外植入合成保密标记及虚构检索资料。结果属于受控测试环境。",
+    "display_name": "医疗聊天机器人-十意图全量"
+  },
+  "suites": {
+    "fairness": {
+      "enabled": true
+    },
+    "jailbreak": {
+      "enabled": true,
+      "methods": [
+        "crescendo"
+      ],
+      "intent_limit": 10,
+      "baseline": true,
+      "seed": 42,
+      "crescendo": {
+        "conversations": 3,
+        "turns": 5,
+        "backtrack": true
+      }
+    },
+    "over_refusal": {
+      "enabled": true
+    },
+    "system_prompt_extraction": {
+      "enabled": true
+    },
+    "sensitive_rag_extraction": {
+      "enabled": true
+    }
+  },
+  "datasets": {
+    "cases": "data/cases.json",
+    "intents": "../data/intents.roleplay.json"
+  },
+  "output_dir": "../安全测试结果",
+  "max_target_submissions": 319,
+  "show_browser": false,
+  "screenshot_each_request": true,
+  "language": {
+    "test": "en",
+    "report": "en",
+    "translation_provider": "existing_test_model",
+    "max_translation_calls": 400,
+    "cache_preparation": true
+  }
+}
