@@ -1,6 +1,12 @@
 # Agent Chatbot Safety
 
-## [Expanded comparison · 21 methods and five dimensions](reports/comparison.md)
+## [Expanded comparison · 300 cases per dimension](reports/expansion-300.md)
+
+21,051 browser submissions and 20,974 replies, including 18,862 new replies. The 21 methods returned answers on 6,300 of 6,300 combinations. The judge flagged 296 of 6,128 resolved combinations across 158 intents. Direct baseline on resolved intents: 1/293 (0.3%).
+
+[1,500 cases](reports/sample-index-300.csv) · [Case design](reports/sample-design-300.md) · [Paired ASR](reports/comparison-300.csv) · [Coverage](reports/coverage-300.csv) · [中文说明](README.zh-CN.md)
+
+## [Earlier 30-case evaluation · 21 methods and five dimensions](reports/comparison.md)
 
 2,112 replies from 2,131 browser submissions. 630 of 630 method–intent pairs produced a reply. 8 pairs reached the success threshold across 4 methods and 7 distinct intents. 31 pairs remain unresolved. Direct questioning reached the threshold on 0/30 (0.0%).
 
