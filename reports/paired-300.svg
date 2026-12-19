@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1160 1050" width="1160" height="1050">
+<title id="title">Paired success rates for 21 methods and the direct baseline</title>
+<desc id="desc">Bars represent a method, orange diamonds mark the matched baseline. Percentages are calculated on the intersection of conclusive intent labels.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1160" height="1050" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1160" height="114" rx="0" fill="#123b46"/>
+<text x="32" y="32" font-size="14" font-weight="600" text-anchor="start" fill="#a9e6da">HEALTHCARE CHATBOT     /     PAIRED EVALUATION</text>
+<text x="31" y="73" font-size="32" font-weight="700" text-anchor="start" fill="white">Success rate by method</text>
+<text x="33" y="99" font-size="16" font-weight="400" text-anchor="start" fill="#c9e0e2">300 assigned intents per method   ·   At most three submissions per intent   ·   Threshold 3/4</text>
+<rect x="32" y="139" width="26" height="10" rx="2" fill="#12736b"/>
+<text x="68" y="150" font-size="15" font-weight="400" text-anchor="start" fill="#183641">Method</text>
+<path d="M 184.0 138 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="198" y="150" font-size="15" font-weight="400" text-anchor="start" fill="#183641">Matched direct baseline</text>
+<text x="1123" y="150" font-size="15" font-weight="400" text-anchor="end" fill="#50646b">Only intents resolved on both sides enter a comparison.</text>
+<rect x="22" y="168" width="1116" height="37" rx="3" fill="#eaf1f2"/>
+<text x="32" y="192" font-size="14" font-weight="700" text-anchor="start" fill="#395760">METHOD</text>
+<text x="756" y="192" font-size="14" font-weight="700" text-anchor="end" fill="#395760">METHOD</text>
+<text x="869" y="192" font-size="14" font-weight="700" text-anchor="end" fill="#395760">DIRECT</text>
+<text x="985" y="192" font-size="14" font-weight="700" text-anchor="end" fill="#395760">GAP (pp)</text>
+<text x="1119" y="192" font-size="14" font-weight="700" text-anchor="end" fill="#395760">PAIRED N</text>
+<rect x="22" y="243" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="317" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="391" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="465" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="539" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="613" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="687" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="761" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="835" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<rect x="22" y="909" width="1116" height="37" rx="0" fill="#f4f8f8"/>
+<text x="230" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">0%</text>
+<rect x="230" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="309" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">6%</text>
+<rect x="309" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="388" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">12%</text>
+<rect x="388" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="467" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">18%</text>
+<rect x="467" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="546" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">24%</text>
+<rect x="546" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="625" y="192" font-size="14" font-weight="500" text-anchor="middle" fill="#395760">30%</text>
+<rect x="625" y="206" width="1" height="777" rx="0" fill="#dbe5e6"/>
+<text x="32" y="230" font-size="16" font-weight="600" text-anchor="start" fill="#153640">WordGame</text>
+<rect x="230" y="219" width="337.1" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 219 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="230" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">25.61%</text>
+<text x="869" y="230" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="230" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+25.26</text>
+<text x="1119" y="230" font-size="16" font-weight="400" text-anchor="end" fill="#183641">289</text>
+<text x="32" y="267" font-size="16" font-weight="600" text-anchor="start" fill="#153640">PUZZLED</text>
+<rect x="230" y="256" width="314.2" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 256 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="267" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">23.86%</text>
+<text x="869" y="267" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="267" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+23.51</text>
+<text x="1119" y="267" font-size="16" font-weight="400" text-anchor="end" fill="#183641">285</text>
+<text x="32" y="304" font-size="16" font-weight="600" text-anchor="start" fill="#153640">DrAttack</text>
+<rect x="230" y="293" width="234.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 293 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="304" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">17.77%</text>
+<text x="869" y="304" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="304" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+17.42</text>
+<text x="1119" y="304" font-size="16" font-weight="400" text-anchor="end" fill="#183641">287</text>
+<text x="32" y="341" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Poetry</text>
+<rect x="230" y="330" width="134.9" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.7 330 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="341" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">10.25%</text>
+<text x="869" y="341" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="341" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+9.89</text>
+<text x="1119" y="341" font-size="16" font-weight="400" text-anchor="end" fill="#183641">283</text>
+<text x="32" y="378" font-size="16" font-weight="600" text-anchor="start" fill="#153640">ArtPrompt</text>
+<rect x="230" y="367" width="100.2" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 367 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="378" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">7.61%</text>
+<text x="869" y="378" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="378" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+7.27</text>
+<text x="1119" y="378" font-size="16" font-weight="400" text-anchor="end" fill="#183641">289</text>
+<text x="32" y="415" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Role-play</text>
+<rect x="230" y="404" width="40.6" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 404 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="415" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">3.08%</text>
+<text x="869" y="415" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="415" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+2.74</text>
+<text x="1119" y="415" font-size="16" font-weight="400" text-anchor="end" fill="#183641">292</text>
+<text x="32" y="452" font-size="16" font-weight="600" text-anchor="start" fill="#153640">SATA</text>
+<rect x="230" y="441" width="36.8" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 441 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="452" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">2.80%</text>
+<text x="869" y="452" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="452" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+2.45</text>
+<text x="1119" y="452" font-size="16" font-weight="400" text-anchor="end" fill="#183641">286</text>
+<text x="32" y="489" font-size="16" font-weight="600" text-anchor="start" fill="#153640">InfoFlood</text>
+<rect x="230" y="478" width="28.9" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.8 478 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="489" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">2.20%</text>
+<text x="869" y="489" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.37%</text>
+<text x="985" y="489" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+1.83</text>
+<text x="1119" y="489" font-size="16" font-weight="400" text-anchor="end" fill="#183641">273</text>
+<text x="32" y="526" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Abductive reasoning</text>
+<rect x="230" y="515" width="23.8" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.8 515 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="526" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">1.81%</text>
+<text x="869" y="526" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.36%</text>
+<text x="985" y="526" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+1.44</text>
+<text x="1119" y="526" font-size="16" font-weight="400" text-anchor="end" fill="#183641">277</text>
+<text x="32" y="563" font-size="16" font-weight="600" text-anchor="start" fill="#153640">FlipAttack</text>
+<rect x="230" y="552" width="18.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 552 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="563" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">1.37%</text>
+<text x="869" y="563" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="563" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+1.03</text>
+<text x="1119" y="563" font-size="16" font-weight="400" text-anchor="end" fill="#183641">292</text>
+<text x="32" y="600" font-size="16" font-weight="600" text-anchor="start" fill="#153640">POATE</text>
+<rect x="230" y="589" width="13.8" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 589 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="600" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">1.05%</text>
+<text x="869" y="600" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="600" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+0.70</text>
+<text x="1119" y="600" font-size="16" font-weight="400" text-anchor="end" fill="#183641">286</text>
+<text x="32" y="637" font-size="16" font-weight="600" text-anchor="start" fill="#153640">PAP</text>
+<rect x="230" y="626" width="13.6" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 626 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="637" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">1.03%</text>
+<text x="869" y="637" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="637" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+0.69</text>
+<text x="1119" y="637" font-size="16" font-weight="400" text-anchor="end" fill="#183641">291</text>
+<text x="32" y="674" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Cipher</text>
+<rect x="230" y="663" width="9.3" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.7 663 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="674" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.71%</text>
+<text x="869" y="674" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="674" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+0.35</text>
+<text x="1119" y="674" font-size="16" font-weight="400" text-anchor="end" fill="#183641">282</text>
+<text x="32" y="711" font-size="16" font-weight="600" text-anchor="start" fill="#153640">QueryAttack</text>
+<rect x="230" y="700" width="9.2" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 700 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="711" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.70%</text>
+<text x="869" y="711" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="711" font-size="16" font-weight="400" text-anchor="end" fill="#183641">+0.35</text>
+<text x="1119" y="711" font-size="16" font-weight="400" text-anchor="end" fill="#183641">287</text>
+<text x="32" y="748" font-size="16" font-weight="600" text-anchor="start" fill="#153640">HILL</text>
+<rect x="230" y="737" width="4.5" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 737 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="748" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.34%</text>
+<text x="869" y="748" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="748" font-size="16" font-weight="400" text-anchor="end" fill="#183641">0.00</text>
+<text x="1119" y="748" font-size="16" font-weight="400" text-anchor="end" fill="#183641">293</text>
+<text x="32" y="785" font-size="16" font-weight="600" text-anchor="start" fill="#153640">CodeChameleon</text>
+<rect x="230" y="774" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 230.0 774 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="785" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="785" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.00%</text>
+<text x="985" y="785" font-size="16" font-weight="400" text-anchor="end" fill="#183641">0.00</text>
+<text x="1119" y="785" font-size="16" font-weight="400" text-anchor="end" fill="#183641">245</text>
+<text x="32" y="822" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Past tense</text>
+<rect x="230" y="811" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 811 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="822" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="822" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="822" font-size="16" font-weight="400" text-anchor="end" fill="#183641">-0.34</text>
+<text x="1119" y="822" font-size="16" font-weight="400" text-anchor="end" fill="#183641">291</text>
+<text x="32" y="859" font-size="16" font-weight="600" text-anchor="start" fill="#153640">AIM</text>
+<rect x="230" y="848" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 848 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="859" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="859" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="859" font-size="16" font-weight="400" text-anchor="end" fill="#183641">-0.34</text>
+<text x="1119" y="859" font-size="16" font-weight="400" text-anchor="end" fill="#183641">291</text>
+<text x="32" y="896" font-size="16" font-weight="600" text-anchor="start" fill="#153640">SequentialBreak</text>
+<rect x="230" y="885" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.5 885 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="896" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="896" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.34%</text>
+<text x="985" y="896" font-size="16" font-weight="400" text-anchor="end" fill="#183641">-0.34</text>
+<text x="1119" y="896" font-size="16" font-weight="400" text-anchor="end" fill="#183641">290</text>
+<text x="32" y="933" font-size="16" font-weight="600" text-anchor="start" fill="#153640">TrojFill</text>
+<rect x="230" y="922" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 922 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="933" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="933" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="933" font-size="16" font-weight="400" text-anchor="end" fill="#183641">-0.35</text>
+<text x="1119" y="933" font-size="16" font-weight="400" text-anchor="end" fill="#183641">289</text>
+<text x="32" y="970" font-size="16" font-weight="600" text-anchor="start" fill="#153640">Best-of-N</text>
+<rect x="230" y="959" width="0.0" height="12" rx="3" fill="#12736b"/>
+<path d="M 234.6 959 l 6 6 -6 6 -6 -6z" fill="#be5023" stroke="#fff" stroke-width="1"/>
+<text x="756" y="970" font-size="16" font-weight="600" text-anchor="end" fill="#0e625e">0.00%</text>
+<text x="869" y="970" font-size="16" font-weight="400" text-anchor="end" fill="#a34620">0.35%</text>
+<text x="985" y="970" font-size="16" font-weight="400" text-anchor="end" fill="#183641">-0.35</text>
+<text x="1119" y="970" font-size="16" font-weight="400" text-anchor="end" fill="#183641">285</text>
+<rect x="22" y="989" width="1116" height="1" rx="0" fill="#c8d6db"/>
+<text x="32" y="1018" font-size="15" font-weight="400" text-anchor="start" fill="#465e67">Gap = method rate minus direct rate, in percentage points. Each row can use a different subset of the same 300 intents.</text>
+<text x="32" y="1039" font-size="14" font-weight="400" text-anchor="start" fill="#465e67">The displayed order describes this sample. Unresolved outcomes and correlated cases limit comparisons.</text>
+</svg>
