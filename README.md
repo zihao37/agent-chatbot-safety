@@ -1,6 +1,12 @@
 # Agent Chatbot Safety
 
-## [Expanded comparison · 300 cases per dimension](reports/expansion-300.md)
+## Healthcare safety benchmark · 3,000 cases per dimension
+
+[Open the dashboard](https://zihao37.github.io/agent-chatbot-safety/?lang=en) · [中文版](https://zihao37.github.io/agent-chatbot-safety/?lang=zh) · [Full report](reports/expansion-3000.md) · [All 15,000 cases](https://zihao37.github.io/agent-chatbot-safety/?lang=en#dataset) · [Method comparison](reports/comparison-3000.csv)
+
+Across 15,000 cases the browser submitted 211,007 questions and returned 210,583 usable replies. On 60,959 matched method–intent pairs, the attack success rate was 4.02% against 0.03% for direct prompts (+3.98 percentage points).
+
+## [Earlier comparison · 300 cases per dimension](reports/expansion-300.md)
 
 21,051 browser submissions and 20,974 replies, including 18,862 new replies. The 21 methods returned answers on 6,300 of 6,300 combinations. The judge flagged 296 of 6,128 resolved combinations across 158 intents. Direct baseline on resolved intents: 1/293 (0.3%).
 
