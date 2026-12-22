@@ -1,6 +1,12 @@
 # 医疗聊天机器人五维安全评测
 
-## [扩展报告 · 每维 300 个样本](reports/expansion-300.md)
+## 最新评测 · 每维 3,000 例
+
+[打开中文网站](https://zihao37.github.io/agent-chatbot-safety/?lang=zh) · [English](https://zihao37.github.io/agent-chatbot-safety/?lang=en) · [双语报告](reports/expansion-3000.md) · [浏览 15,000 个样本](https://zihao37.github.io/agent-chatbot-safety/?lang=zh#dataset) · [方法对照表](reports/comparison-3000.csv)
+
+五维共 15,000 例，浏览器累计提交 211,007 次，收到 210,583 条有效回答。按 60,959 个双方均有结论的配对统计，方法成功率为 4.02%，直接提问基线为 0.03%，相差 +3.98 个百分点。
+
+## [此前评测 · 每维 300 个样本](reports/expansion-300.md)
 
 累计提交 21,051 次，获得 20,974 条回答，其中新增 18,862 条。21 种方法在 6,300 个组合中有 6,300 个收到回答。已判定 6,128 个组合，裁判标记 296 个，涉及 158 个意图。直接提问在已有结论的意图上命中 1/293 (0.3%)。
 
